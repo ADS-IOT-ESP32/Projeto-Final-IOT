@@ -173,6 +173,43 @@ Wi-Fi:               Conectado
 - **Não publique sua Write API Key nem a senha do Wi-Fi** em repositórios públicos. Remova esses dados antes de compartilhar o código.
 - Projeto testado e aprovado com **NodeMCU ESP8266**.
 
+## Demonstração do Projeto
+
+Registros da montagem e dos testes realizados com a estação
+meteorológica IoT.
+
+### Protótipo desenvolvido
+
+<p align="center">
+  <img src="./imagens/prototipo.png" width="280">
+</p>
+
+<p align="center">
+  <em>Montagem do circuito com NodeMCU ESP8266 e sensores.</em>
+</p>
+
+### Testes de funcionamento
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="./imagens/chuva_n_detectada.png" width="250">
+    </td>
+    <td align="center">
+      <img src="./imagens/chuva_detectada.png" width="250">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Sem chuva</b></td>
+    <td align="center"><b>Chuva detectada</b></td>
+  </tr>
+</table>
+
+Os testes demonstram o monitoramento das variáveis
+meteorológicas e a identificação da presença de chuva,
+com atualização das informações no Monitor Serial
+da Arduino IDE.
+
 ## Referências
 
 **1. Cultivo do caju (justificativa da escolha do cajueiro)**
