@@ -13,6 +13,15 @@ Estação meteorológica construída com a placa **NodeMCU ESP8266** (kit Inicia
 - **Qualidade do ar** (PPM)
 - **Detecção de chuva**, com alarme sonoro e luminoso
 Os dados aparecem no **Monitor Serial** da Arduino IDE a cada 3 segundos e são enviados à nuvem pelo **ThingSpeak** a cada 20 segundos, onde ficam disponíveis em gráficos que podem ser acessados de qualquer lugar.
+
+## Apresentação do Projeto
+
+A apresentação reúne os principais aspectos do projeto, incluindo
+sua motivação, objetivos, componentes utilizados, funcionamento da
+estação meteorológica e aplicação no monitoramento das condições
+climáticas para o cultivo do cajueiro.
+
+[Acessar apresentação do projeto no Canva](https://canva.link/vch1d6bbwkzaxcm)
  
 ## Equipe
  
